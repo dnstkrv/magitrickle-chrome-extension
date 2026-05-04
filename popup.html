@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>MagiTrickle</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="popup">
+  <h1>MagiTrickle</h1>
+
+  <div class="row">
+    <button id="refreshDomains">Обновить домены</button>
+    <button id="openOptions">Настройки</button>
+  </div>
+
+  <label class="field">
+    Интерфейс MT
+    <select id="interfaceSelect"></select>
+  </label>
+
+  <div class="field">
+    Группа для этой вкладки
+    <strong id="tabGroup">...</strong>
+  </div>
+
+  <div class="row">
+    <button id="selectAll">Все</button>
+    <button id="selectNone">Ничего</button>
+  </div>
+
+  <div id="domains" class="domains muted">Домены ещё не собраны. Обнови страницу и открой расширение ещё раз.</div>
+
+  <button id="add" class="primary">Добавить отмеченные и сохранить MT</button>
+  <pre id="status"></pre>
+
+  <script src="mt-api.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

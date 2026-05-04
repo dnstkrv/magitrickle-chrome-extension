@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Настройки MagiTrickle</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="options">
+  <h1>Настройки MagiTrickle</h1>
+
+  <label class="field">
+    Адрес MagiTrickle
+    <input id="mtUrl" placeholder="http://192.168.1.1:8080">
+  </label>
+
+  <label class="field">
+    API prefix
+    <input id="apiPrefix" placeholder="/api/v1">
+  </label>
+
+  <label class="field">
+    Имя общей группы
+    <input id="groupName" placeholder="extension">
+  </label>
+
+  <label class="field">
+    Режим добавления
+    <select id="groupMode">
+      <option value="single">Все домены в общую группу</option>
+      <option value="tabSite">Все домены вкладки в группу сайта</option>
+    </select>
+  </label>
+
+  <div class="row">
+    <button id="save">Сохранить настройки</button>
+    <button id="loadInterfaces">Запросить интерфейсы из MT</button>
+  </div>
+
+  <label class="field">
+    Интерфейс для новых групп
+    <select id="interfaceSelect"></select>
+  </label>
+
+  <pre id="status"></pre>
+
+  <script src="mt-api.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
